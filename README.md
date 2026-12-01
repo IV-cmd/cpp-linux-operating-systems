@@ -1,4 +1,4 @@
-# linux-operating-systems
+# cpp-linux-operating-systems
 
 Phase 4 of my systems engineering notes: what actually happens when a C++ program runs on a Linux machine. Processes, virtual memory, system calls, file descriptors, filesystems, scheduling, signals and debugging, each one shown with small C++ programs and real output from my own machine. Phase 1 is [cpp-language-foundations](https://github.com/IV-cmd/cpp-language-foundations), Phase 2 is [cpp-memory-management](https://github.com/IV-cmd/cpp-memory-management) and Phase 3 is [cpp-concurrency-multithreading](https://github.com/IV-cmd/cpp-concurrency-multithreading).
 
