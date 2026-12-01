@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">Measured: <code>page_faults.cpp</code> — 64 MiB <code>mmap</code>, then touch every page</div>
+<table class="t"><tr><th>Step</th><th>VmSize delta</th><th>VmRSS delta</th><th>minor faults delta</th><th>major faults delta</th></tr><tr><td>after <code>mmap</code> (no touch)</td><td>+65536 kB</td><td>+136 kB</td><td>2</td><td>0</td></tr><tr><td>after touching every page</td><td>0 kB</td><td>+65536 kB</td><td>16384</td><td>0</td></tr></table><div class="arrow">↓</div>64 MiB / 4 KiB pages = 16384 pages, and exactly 16384 minor faults: one per page, resolved from the zero page without any disk I/O.
+
+</div>

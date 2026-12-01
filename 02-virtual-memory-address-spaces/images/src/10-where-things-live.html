@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">Where each thing in the program lives</div>
+<table class="t"><tr><th>Thing</th><th>Region</th></tr><tr><td><code>main</code>'s code</td><td>text</td></tr><tr><td><code>int globalCount = 100;</code></td><td>data</td></tr><tr><td><code>int uninitialisedCount;</code></td><td>BSS</td></tr><tr><td><code>int requestId = 42;</code></td><td>stack</td></tr><tr><td><code>int* buffer</code> (the pointer itself)</td><td>stack</td></tr><tr><td>the 1000 ints from <code>new int[1000]</code></td><td>heap</td></tr><tr><td><code>printf</code>'s code</td><td>a shared-library mapping (libc)</td></tr></table>
+<div class="caption">The pointer and the thing it points to are two different objects in two different places.</div>
+</div>

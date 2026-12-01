@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">Three processes, one physical RAM</div>
+<div class="row" style=""><div class="cell blue" style="flex:1;min-width:0px"><div class="big">eos-server</div></div><div class="cell green" style="flex:1;min-width:0px"><div class="big">prometheus</div></div><div class="cell orange" style="flex:1;min-width:0px"><div class="big">grafana-agent</div></div></div><div class="arrow">↓</div><div class="row" style=""><div class="cell gray" style="flex:1;min-width:0px"><div class="big">physical RAM</div><div class="small">shared by all of them</div></div></div>
+<div class="caption">If eos-server could write anywhere in RAM, one bug could corrupt the monitoring stack. Virtual memory is how Linux stops that.</div>
+</div>

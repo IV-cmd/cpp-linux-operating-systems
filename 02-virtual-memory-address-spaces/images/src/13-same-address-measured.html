@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">Measured: <code>same_address.cpp</code> after <code>fork()</code></div>
+<table class="t"><tr><th></th><th>PID</th><th>&amp;counter</th><th>counter after child sets 100</th></tr><tr><td>parent</td><td>394734</td><td>0x5bc920556154</td><td>0</td></tr><tr><td>child</td><td>394735</td><td>0x5bc920556154</td><td>100</td></tr></table><div class="arrow">↓</div>Same virtual address in both processes, different values: each process has its own page tables, so the same virtual address maps to different physical frames.
+
+</div>

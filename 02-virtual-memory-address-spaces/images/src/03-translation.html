@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">Virtual address → physical address</div>
+<div class="row" style=""><div class="cell blue" style="flex:1;min-width:0px"><div class="big">eos-server</div><div class="small">virtual 0x1000</div></div><div class="cell green" style="flex:1;min-width:0px"><div class="big">prometheus</div><div class="small">virtual 0x1000</div></div></div><div class="arrow">↓</div><div class="row" style=""><div class="cell blue" style="flex:1;min-width:0px"><div class="big">MMU + eos-server's page table</div></div><div class="cell green" style="flex:1;min-width:0px"><div class="big">MMU + prometheus's page table</div></div></div><div class="arrow">↓</div><div class="row" style=""><div class="cell blue" style="flex:1;min-width:0px"><div class="big">physical frame 0xA000</div></div><div class="cell green" style="flex:1;min-width:0px"><div class="big">physical frame 0xB000</div></div></div>
+<div class="caption">The MMU in the CPU translates every access. The kernel builds one page table per process and switches tables when it switches processes.</div>
+</div>

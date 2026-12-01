@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">Three outcomes of a page fault</div>
+<table class="t"><tr><th>Kind</th><th>What the kernel does</th><th>Cost</th><th>Example</th></tr><tr><td>minor</td><td><span class="pill ok">maps a frame it already has, no disk I/O</span></td><td>no disk I/O, so cheap</td><td>first touch of fresh heap memory</td></tr><tr><td>major</td><td><span class="pill warn">reads the page from storage first</span></td><td>a disk read</td><td>first read of an mmap'd file that isn't cached</td></tr><tr><td>invalid</td><td><span class="pill">sends SIGSEGV</span></td><td>the process usually dies</td><td>a null pointer, or writing to read-only memory</td></tr></table>
+<div class="caption">A page fault is a mechanism, not a crash. Only the third kind is a bug.</div>
+</div>

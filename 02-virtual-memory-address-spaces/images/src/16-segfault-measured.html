@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">Measured: <code>segfault.cpp</code></div>
+<table class="t"><tr><th>Case</th><th>Signal info printed</th><th>Exit status</th></tr><tr><td>read <code>*(volatile int*)0x10</code></td><td><code>SIGSEGV at 0x10 code SEGV_MAPERR</code></td><td>139</td></tr><tr><td>write into a <code>PROT_READ</code> mapping</td><td><code>SIGSEGV at 0x7e94… code SEGV_ACCERR</code></td><td>139</td></tr><tr><td>same program without a handler</td><td>shell reports <code>Segmentation fault</code></td><td>139</td></tr></table><div class="arrow">↓</div>A handler can log the fault and exit cleanly, but the default action is the same: the kernel kills the process with SIGSEGV.
+
+</div>

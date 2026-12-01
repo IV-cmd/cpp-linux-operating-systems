@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">Measured: <code>major_faults.cpp</code> — read a 16 MiB file twice through <code>mmap</code></div>
+<table class="t"><tr><th>Pass</th><th>major faults</th><th>minor faults</th><th>checksum</th></tr><tr><td>first pass</td><td>1</td><td>256</td><td>282624</td></tr><tr><td>second pass</td><td>0</td><td>0</td><td>282624</td></tr></table><div class="arrow">↓</div>The first pass faulted the pages in from the file (one major fault covers a run of pages); the second pass found them already resident.
+
+</div>

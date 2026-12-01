@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">Reading a line of <code>/proc/&lt;pid&gt;/maps</code></div>
+<table class="t"><tr><th>Column</th><th>Example</th><th>Meaning</th></tr><tr><td>address range</td><td><code>55d1c0a4f000-55d1c0a50000</code></td><td>start and end of the mapping</td></tr><tr><td>permissions</td><td><code>r-xp</code></td><td>read, write, execute; <code>p</code> private (copy-on-write) or <code>s</code> shared</td></tr><tr><td>offset</td><td><code>00001000</code></td><td>where in the file the mapping starts</td></tr><tr><td>device, inode</td><td><code>08:01 1234567</code></td><td>which file it's from (0 for anonymous)</td></tr><tr><td>path</td><td><code>/usr/lib/.../libc.so.6</code>, <code>[heap]</code>, <code>[stack]</code></td><td>the file, a special name, or blank for anonymous</td></tr></table>
+
+</div>

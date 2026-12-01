@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">Measured: <code>memory_layout.cpp</code> — one run</div>
+<table class="t"><tr><th>Object</th><th>Virtual address</th></tr><tr><td>text (<code>&amp;main</code>)</td><td>0x62077354b9bd</td></tr><tr><td>data (<code>&amp;globalCount</code>)</td><td>0x620773550010</td></tr><tr><td>bss (<code>&amp;uninitialisedCount</code>)</td><td>0x620773550274</td></tr><tr><td>heap (<code>new int[100]</code>)</td><td>0x620780f0ceb0</td></tr><tr><td>stack (<code>&amp;requestId</code>)</td><td>0x7ffe48904d84</td></tr><tr><td>shared library (<code>printf</code>)</td><td>0x790f9ba80e10</td></tr><tr><td><code>mmap</code> region</td><td>0x790f9b900000</td></tr></table><div class="arrow">↓</div>Text, data and bss sit close together low down; heap, mmap regions and shared libraries in the middle; the stack near the top. Every run gets different addresses (ASLR).
+
+</div>
