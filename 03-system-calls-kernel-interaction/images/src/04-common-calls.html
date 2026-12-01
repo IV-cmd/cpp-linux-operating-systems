@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">System calls I already use</div>
+<table class="t"><tr><th>System call</th><th>Purpose</th><th>Where I met it</th></tr><tr><td><code>openat</code></td><td>open a file</td><td>this module</td></tr><tr><td><code>read</code> / <code>write</code></td><td>move bytes</td><td>this module, Module 4</td></tr><tr><td><code>close</code></td><td>release an fd</td><td>Module 4</td></tr><tr><td><code>clone</code> (fork, threads)</td><td>create a process or thread</td><td>Module 1, Phase 3</td></tr><tr><td><code>execve</code></td><td>replace the program</td><td>Module 1</td></tr><tr><td><code>wait4</code> (waitpid)</td><td>wait for a child</td><td>Module 1</td></tr><tr><td><code>mmap</code></td><td>map memory</td><td>Module 2</td></tr><tr><td><code>socket</code> / <code>connect</code></td><td>network connections</td><td>later</td></tr></table>
+<div class="caption">These are kernel interfaces, not C++ features. C++ code reaches them through library functions.</div>
+</div>

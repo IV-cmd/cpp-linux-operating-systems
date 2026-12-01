@@ -1,0 +1,7 @@
+<div class="card ">
+<div class="title">Measured: <code>cout_buffering.cpp</code> under <code>strace -e write</code></div>
+<table class="t"><tr><th>Program line</th><th>What strace saw</th></tr><tr><td>three <code>'\n'</code> lines, then <code>endl</code> lines</td><td>one <code>write(1, …, 57)</code> covering 3 newline lines + endl line 1</td></tr><tr><td>second <code>endl</code></td><td><code>write(1, "endl line 2
+", 12)</code></td></tr><tr><td>third <code>endl</code></td><td><code>write(1, "endl line 3
+", 12)</code></td></tr></table><div class="arrow">↓</div><code>'\n'</code> only fills the buffer; <code>endl</code> flushes, so each <code>endl</code> became its own <code>write()</code> system call.
+
+</div>

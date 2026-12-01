@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title"><code>strace</code> commands I used</div>
+<table class="t"><tr><th>Command</th><th>What it shows</th></tr><tr><td><code>strace ./prog</code></td><td>every system call, its arguments and its return value</td></tr><tr><td><code>strace -e trace=openat,read,write,close ./prog</code></td><td>only those calls</td></tr><tr><td><code>strace -c ./prog</code></td><td>a summary table: calls, errors and time per syscall</td></tr><tr><td><code>strace -p PID</code></td><td>attach to a running process</td></tr><tr><td><code>strace -f ./prog</code></td><td>follow child processes and threads too</td></tr></table>
+
+</div>

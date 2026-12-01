@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">Library call or system call?</div>
+<table class="t"><tr><th>I call</th><th>Is it a system call?</th><th>What really happens</th></tr><tr><td><code>open()</code>, <code>read()</code>, <code>close()</code></td><td><span class="pill ok">thin wrappers</span></td><td>one system call each</td></tr><tr><td><code>std::cout &lt;&lt; "Hello"</code></td><td><span class="pill">no</span></td><td>copies into a buffer; a <code>write</code> happens later</td></tr><tr><td><code>new</code> / <code>malloc</code></td><td><span class="pill warn">sometimes</span></td><td>usually reuses heap memory; occasionally <code>brk</code> or <code>mmap</code></td></tr><tr><td><code>std::sort</code></td><td><span class="pill">no</span></td><td>pure user-space computation</td></tr></table>
+
+</div>

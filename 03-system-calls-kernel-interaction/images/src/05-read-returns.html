@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">What <code>read(fd, buffer, 100)</code> can return</div>
+<table class="t"><tr><th>Return value</th><th>Meaning</th><th>What I do</th></tr><tr><td>100</td><td><span class="pill ok">got everything I asked for</span></td><td>carry on</td></tr><tr><td>1 to 99</td><td><span class="pill warn">got some of it</span></td><td>use what I got, maybe read again</td></tr><tr><td>0</td><td>end of file</td><td>stop</td></tr><tr><td>-1</td><td><span class="pill">error, details in errno</span></td><td>check errno; retry on EINTR</td></tr></table>
+
+</div>

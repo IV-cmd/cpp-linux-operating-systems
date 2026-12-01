@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title"><code>open()</code> isn't the system call itself</div>
+<div class="row" style=""><div class="cell blue" style="flex:1;min-width:0px"><div class="big">my C++ code</div><div class="small"><code>open("eos-data.txt", O_RDONLY)</code></div></div></div><div class="arrow">↓</div><div class="row" style=""><div class="cell green" style="flex:1;min-width:0px"><div class="big">glibc wrapper <code>open()</code></div><div class="small">puts the number 257 and the arguments in registers</div></div></div><div class="arrow">↓</div><div class="row" style=""><div class="cell orange" style="flex:1;min-width:0px"><div class="big"><code>syscall</code> instruction</div><div class="small">enters the kernel</div></div></div><div class="arrow">↓</div><div class="row" style=""><div class="cell purple" style="flex:1;min-width:0px"><div class="big">kernel: <code>openat</code></div><div class="small">does the work</div></div></div>
+<div class="caption">On modern Linux, glibc's <code>open()</code> uses the <code>openat</code> system call. <code>strace</code> shows the real names.</div>
+</div>

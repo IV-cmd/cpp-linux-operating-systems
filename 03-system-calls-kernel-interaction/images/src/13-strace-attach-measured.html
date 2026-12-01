@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">Measured: attaching <code>strace</code> to a running process</div>
+<table class="t"><tr><th>Command</th><th>Result</th></tr><tr><td><code>cat /proc/sys/kernel/yama/ptrace_scope</code></td><td>1</td></tr><tr><td><code>strace -p &lt;pid&gt;</code></td><td><code>ptrace(PTRACE_SEIZE, …): Operation not permitted</code>, exit 1</td></tr></table><div class="arrow">↓</div>Yama scope 1 lets a process trace only its children. Tracing a running server needs <code>sudo</code> or a scope of 0 — and on Compiler Explorer there is no <code>strace</code> at all.
+
+</div>

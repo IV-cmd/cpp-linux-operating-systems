@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">What happens on <code>read()</code></div>
+<div class="row" style=""><div class="cell blue" style="flex:1;min-width:0px"><div class="big">eos-server</div><div class="small">calls <code>read(fd, buf, 100)</code></div></div></div><div class="arrow">↓</div><div class="row" style=""><div class="cell orange" style="flex:1;min-width:0px"><div class="big">CPU switches to kernel mode</div><div class="small">via the <code>syscall</code> instruction</div></div></div><div class="arrow">↓</div><div class="row" style=""><div class="cell purple" style="flex:1;min-width:0px"><div class="big">kernel</div><div class="small">checks the fd and permissions, finds the data</div></div></div><div class="arrow">↓</div><div class="row" style=""><div class="cell gray" style="flex:1;min-width:0px"><div class="big">page cache or disk</div></div></div><div class="arrow">↓</div><div class="row" style=""><div class="cell blue" style="flex:1;min-width:0px"><div class="big">back to user mode</div><div class="small">returns the byte count (or -1 and errno)</div></div></div>
+
+</div>

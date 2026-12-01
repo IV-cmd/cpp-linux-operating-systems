@@ -1,0 +1,6 @@
+<div class="card ">
+<div class="title">Measured: <code>raw_syscall.cpp</code> and <code>strace</code></div>
+<table class="t"><tr><th>Name</th><th>Number on x86-64 Linux</th></tr><tr><td><code>SYS_read</code></td><td>0</td></tr><tr><td><code>SYS_write</code></td><td>1</td></tr><tr><td><code>SYS_close</code></td><td>3</td></tr><tr><td><code>SYS_openat</code></td><td>257</td></tr></table><div class="arrow">↓</div><code>strace -f -e trace=openat,read,write,close ./raw_read</code> showed the kernel's view: <code>openat(AT_FDCWD, "eos-data.txt", O_RDONLY) = 3</code>, <code>read(3, "HELLO EOS STORAGE
+", 100) = 18</code>, <code>close(3) = 0</code>.
+
+</div>

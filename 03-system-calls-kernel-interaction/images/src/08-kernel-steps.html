@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">Crossing into the kernel</div>
+<div class="row" style=""><div class="cell blue" style="flex:1;min-width:0px"><div class="big">1. receive</div><div class="small">system call number + arguments in registers</div></div><div class="cell orange" style="flex:1;min-width:0px"><div class="big">2. validate</div><div class="small">is this fd mine? am I allowed?</div></div><div class="cell purple" style="flex:1;min-width:0px"><div class="big">3. do it</div><div class="small">or hand it to the filesystem, driver, ...</div></div><div class="cell green" style="flex:1;min-width:0px"><div class="big">4. return</div><div class="small">result in a register, back to user mode</div></div></div>
+<div class="caption">Each crossing costs something. Section 6 measures how much.</div>
+</div>
