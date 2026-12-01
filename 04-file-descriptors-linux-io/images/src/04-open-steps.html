@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">What <code>open()</code> does inside the kernel</div>
+<div class="row" style=""><div class="cell blue" style="flex:1;min-width:0px"><div class="big">1. find</div><div class="small">walk the path through the filesystem</div></div></div><div class="arrow">↓</div><div class="row" style=""><div class="cell orange" style="flex:1;min-width:0px"><div class="big">2. check</div><div class="small">permissions for O_RDONLY</div></div></div><div class="arrow">↓</div><div class="row" style=""><div class="cell purple" style="flex:1;min-width:0px"><div class="big">3. create</div><div class="small">an open file description: offset 0, flags</div></div></div><div class="arrow">↓</div><div class="row" style=""><div class="cell green" style="flex:1;min-width:0px"><div class="big">4. allocate</div><div class="small">the lowest free fd number, pointing at it</div></div></div><div class="arrow">↓</div><div class="row" style=""><div class="cell green" style="flex:1;min-width:0px"><div class="big">return 3</div></div></div>
+
+</div>

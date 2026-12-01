@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">Measured: <code>shared_offset.cpp</code> on <code>HELLO EOS STORAGE\n</code></div>
+<table class="t"><tr><th>Step</th><th>Offset seen</th></tr><tr><td>read 5 bytes through <code>fd</code></td><td>5</td></tr><tr><td><code>dup(fd)</code>, then <code>lseek(dup, 0, SEEK_CUR)</code></td><td>5 — same open file description</td></tr><tr><td>child (after <code>fork()</code>) reads 4 bytes</td><td>parent sees 9 — fork shares the description</td></tr><tr><td>second <code>open()</code> of the same file</td><td>0 — a new description</td></tr></table><div class="arrow">↓</div><code>dup()</code> and <code>fork()</code> copy the descriptor, not the position. Only a fresh <code>open()</code> starts at 0.
+
+</div>

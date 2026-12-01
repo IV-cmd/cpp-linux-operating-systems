@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">Short reads and writes are normal</div>
+<table class="t"><tr><th>Situation</th><th>Asked for</th><th>Can get</th></tr><tr><td>regular file near the end</td><td>100</td><td>only what's left</td></tr><tr><td>pipe or socket</td><td>1000</td><td>whatever has arrived so far</td></tr><tr><td>non-blocking pipe that's nearly full</td><td>1 MiB</td><td>only what fits</td></tr><tr><td>a signal arrives mid-call</td><td>any</td><td>-1 with EINTR, or a partial count</td></tr></table>
+<div class="caption">So the rule is: always loop until I have everything, or until 0 or a real error.</div>
+</div>

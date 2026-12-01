@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">The offset moves with every read</div>
+<table class="t"><tr><th>Call</th><th>Got</th><th>Offset after</th></tr><tr><td><code>open()</code></td><td></td><td>0</td></tr><tr><td><code>read(fd, buf, 5)</code></td><td><code>HELLO</code></td><td>5</td></tr><tr><td><code>read(fd, buf, 4)</code></td><td><code> EOS</code></td><td>9</td></tr><tr><td><code>lseek(fd, 10, SEEK_SET)</code></td><td></td><td>10</td></tr><tr><td><code>read(fd, buf, 100)</code></td><td><code>STORAGE\n</code> (8 bytes)</td><td>18</td></tr><tr><td><code>read(fd, buf, 100)</code></td><td>0 bytes: end of file</td><td>18</td></tr></table>
+<div class="caption">File: <code>HELLO EOS STORAGE\n</code>, 18 bytes.</div>
+</div>

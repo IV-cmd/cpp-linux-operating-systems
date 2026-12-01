@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">What the 3 in <code>fd = 3</code> is not</div>
+<table class="t"><tr><th>It is not</th><th>Because</th></tr><tr><td>the file's contents</td><td>the data is still on disk or in the page cache</td></tr><tr><td>a disk address</td><td>the filesystem knows where the blocks are, I never see that</td></tr><tr><td>a memory address</td><td>it's a small int, not a pointer</td></tr><tr><td>the process ID</td><td>PIDs identify processes; fds are per-process indexes</td></tr></table>
+<div class="caption">It's just an identifier the kernel gave me for an open file in my process's table.</div>
+</div>

@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">Measured: <code>pread_threads.cpp</code> — 8 threads reading one file</div>
+<table class="t"><tr><th>Strategy</th><th>Reads that got the wrong bytes</th></tr><tr><td><code>lseek</code> + <code>read</code> (shared offset)</td><td>197101</td></tr><tr><td><code>pread</code> (explicit offset)</td><td>0</td></tr></table><div class="arrow">↓</div>With one shared offset, threads constantly move each other's position. <code>pread</code> left the file offset untouched: 17 before and after.
+
+</div>

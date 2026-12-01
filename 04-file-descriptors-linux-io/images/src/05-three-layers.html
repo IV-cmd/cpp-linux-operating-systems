@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">fd → open file description → file</div>
+<div style="display:flex;align-items:center;gap:16px"><div style="flex:1"><div class="row" style=""><div class="cell blue" style="flex:1;min-width:0px"><div class="big">process fd table</div><div class="small">fd 3, fd 4 (a dup of 3)</div></div></div></div><div style="font-size:30px;color:#7c3aed">→</div><div style="flex:1"><div style="display:flex;align-items:center;gap:16px"><div style="flex:1"><div class="row" style=""><div class="cell purple" style="flex:1;min-width:0px"><div class="big">open file description</div><div class="small">offset, O_RDONLY, ...</div></div></div></div><div style="font-size:30px;color:#7c3aed">→</div><div style="flex:1"><div class="row" style=""><div class="cell gray" style="flex:1;min-width:0px"><div class="big">the file (inode)</div><div class="small">data, size, owner</div></div></div></div></div></div></div>
+<div class="caption">dup() and fork() give me a second fd pointing at the same description, so they share one offset. A second open() makes a new description with its own offset.</div>
+</div>

@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">How <code>writeAll</code> walks through the buffer</div>
+<div class="row" style=""><div class="cell green" style="flex:1;min-width:0px"><div class="big">already written</div><div class="small"><code>totalWritten</code> bytes</div></div><div class="cell orange" style="flex:1;min-width:0px"><div class="big">still to write</div><div class="small">starts at <code>buffer + totalWritten</code>, length <code>size - totalWritten</code></div></div></div>
+<div class="caption">Each write() returns how much it took. The loop moves the start forward and tries again with what's left.</div>
+</div>

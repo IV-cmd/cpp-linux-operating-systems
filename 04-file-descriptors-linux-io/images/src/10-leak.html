@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">Open per request, never close</div>
+<div class="row" style=""><div class="cell blue" style="flex:1;min-width:0px"><div class="big">request 1</div><div class="small">fd 3</div></div><div class="cell blue" style="flex:1;min-width:0px"><div class="big">request 2</div><div class="small">fd 4</div></div><div class="cell blue" style="flex:1;min-width:0px"><div class="big">request 3</div><div class="small">fd 5</div></div><div class="cell gray" style="flex:1;min-width:0px"><div class="big">...</div></div><div class="cell red" style="flex:1;min-width:0px"><div class="big">limit reached</div><div class="small">open() → EMFILE</div></div></div>
+<div class="caption">"Too many open files" is one of the classic production failures. The server can't open files or accept connections any more.</div>
+</div>

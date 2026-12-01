@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">Serving one read request</div>
+<div class="row" style=""><div class="cell blue" style="flex:1;min-width:0px"><div class="big">1. identify</div><div class="small"><code>/data/experiment/run001.dat</code></div></div><div class="cell blue" style="flex:1;min-width:0px"><div class="big">2. open</div></div><div class="cell blue" style="flex:1;min-width:0px"><div class="big">3. read</div></div><div class="cell blue" style="flex:1;min-width:0px"><div class="big">4. send</div><div class="small">to the client</div></div><div class="cell green" style="flex:1;min-width:0px"><div class="big">5. release</div><div class="small">close the file</div></div></div>
+<div class="caption">After step 2, the kernel needs a way to know which open file I mean in steps 3 to 5. That's a file descriptor.</div>
+</div>

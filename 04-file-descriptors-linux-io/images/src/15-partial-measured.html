@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">Measured: <code>partial_io.cpp</code></div>
+<table class="t"><tr><th>Test</th><th>Result</th></tr><tr><td>(a) one <code>read()</code> of 18 bytes from a regular file</td><td>18 bytes — the whole file</td></tr><tr><td>(b) one <code>read()</code> of 100 bytes from a pipe</td><td>100 bytes — short, pipe had less</td></tr><tr><td>(c) non-blocking <code>write()</code> of 1 MiB to an empty pipe</td><td>65536 of 1048576 bytes — the pipe capacity</td></tr><tr><td>(d) <code>writeAll()</code> of 1 MiB through a pipe with a slow reader</td><td>259 <code>write()</code> calls, 19 interrupted by SIGALRM (EINTR), all 1048576 bytes delivered</td></tr></table><div class="arrow">↓</div>The first write results were <code>69632 4096 4096 4096 4096</code>: even the first call didn't take everything. Compiler Explorer saw 286 calls for the same 1 MiB.
+
+</div>

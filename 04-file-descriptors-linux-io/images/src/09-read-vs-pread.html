@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title"><code>read()</code> vs <code>pread()</code></div>
+<table class="t"><tr><th></th><th><code>read(fd, buf, n)</code></th><th><code>pread(fd, buf, n, offset)</code></th></tr><tr><td>where it reads from</td><td>the shared current offset</td><td>the offset I pass in</td></tr><tr><td>moves the offset?</td><td>yes</td><td><span class="pill ok">no</span></td></tr><tr><td>two threads on one fd</td><td>need a lock around <code>lseek</code> + <code>read</code></td><td><span class="pill ok">safe as is</span></td></tr></table>
+
+</div>

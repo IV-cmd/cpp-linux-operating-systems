@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">Everything is a file descriptor</div>
+<table class="t"><tr><th>Resource</th><th>How I get the fd</th><th>readlink of /proc/self/fd/N</th></tr><tr><td>regular file</td><td><code>open()</code></td><td>the path</td></tr><tr><td>pipe</td><td><code>pipe()</code></td><td><code>pipe:[inode]</code></td></tr><tr><td>TCP socket</td><td><code>socket()</code>, <code>accept()</code></td><td><code>socket:[inode]</code></td></tr><tr><td>event counter</td><td><code>eventfd()</code></td><td><code>anon_inode:[eventfd]</code></td></tr><tr><td>terminal</td><td>inherited</td><td><code>/dev/pts/0</code></td></tr><tr><td>block device</td><td><code>open("/dev/sda")</code></td><td><code>/dev/sda</code></td></tr></table>
+<div class="caption">The same read(), write() and close() work on all of them. That's why one storage server can treat disk files and client connections so similarly.</div>
+</div>

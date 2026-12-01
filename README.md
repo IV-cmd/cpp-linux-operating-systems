@@ -18,9 +18,9 @@ Phase 4 of my systems engineering notes: what actually happens when a C++ progra
 | # | Module |
 |---|---|
 | 1 | [Processes and process management](01-processes-and-process-management/) |
-| 2 | Virtual memory and address spaces |
-| 3 | System calls and kernel interaction |
-| 4 | File descriptors and Linux I/O |
+| 2 | [Virtual memory and address spaces](02-virtual-memory-address-spaces/) |
+| 3 | [System calls and kernel interaction](03-system-calls-kernel-interaction/) |
+| 4 | [File descriptors and Linux I/O](04-file-descriptors-linux-io/) |
 | 5 | Filesystems and disk management |
 | 6 | CPU scheduling and context switching |
 | 7 | Signals, IPC and process communication |

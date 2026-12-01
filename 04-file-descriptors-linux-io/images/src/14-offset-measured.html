@@ -1,0 +1,6 @@
+<div class="card ">
+<div class="title">Measured: <code>read_offset.cpp</code> on <code>HELLO EOS STORAGE
+</code></div>
+<table class="t"><tr><th>Step</th><th>n</th><th>offset after</th><th>data</th></tr><tr><td>read 5</td><td>5</td><td>5</td><td>HELLO</td></tr><tr><td>read 4</td><td>4</td><td>9</td><td> EOS</td></tr><tr><td><code>lseek(fd, 10, SEEK_SET)</code> then read 8</td><td>8</td><td>18</td><td>STORAGE</td></tr><tr><td>read at EOF</td><td>0</td><td>18</td><td>(empty)</td></tr></table><div class="arrow">↓</div>Each <code>read()</code> starts where the last one stopped, because the offset lives in the open file description, not in my buffer.
+
+</div>

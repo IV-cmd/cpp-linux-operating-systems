@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">Measured: <code>fd_leak.cpp</code></div>
+<table class="t"><tr><th>Step</th><th>Result</th></tr><tr><td><code>ulimit -n</code> / <code>/proc/self/limits</code></td><td>soft 65536, hard 524288</td></tr><tr><td>open one file per "request", never close</td><td>fails on request 62</td></tr><tr><td>leaked descriptors</td><td>3..63 — 61 of them</td></tr><tr><td>same loop with an RAII wrapper that closes in its destructor</td><td>10000 requests, highest fd still 3</td></tr></table><div class="arrow">↓</div>On Compiler Explorer the soft limit is 100, so the same program fails there too — the limit differs, the bug doesn't.
+
+</div>
