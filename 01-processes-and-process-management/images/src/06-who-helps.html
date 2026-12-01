@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">What my program asks for, and who provides it</div>
+<table class="t"><tr><th>My program wants to...</th><th>Linux does it by...</th><th>Module</th></tr><tr><td>run instructions</td><td>scheduling its threads on a CPU</td><td>6</td></tr><tr><td>use memory</td><td>giving it a virtual address space</td><td>2</td></tr><tr><td>read a file</td><td>filesystems and I/O through file descriptors</td><td>4, 5</td></tr><tr><td>open a network connection</td><td>the network stack and sockets</td><td>4</td></tr><tr><td>start another program</td><td>creating a new process</td><td>1 (this one)</td></tr></table>
+<div class="caption">My program never touches the hardware directly. It asks the kernel through system calls (Module 3).</div>
+</div>

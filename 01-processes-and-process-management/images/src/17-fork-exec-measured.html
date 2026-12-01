@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">Measured: <code>fork_exec_wait.cpp</code></div>
+<table class="t"><tr><th>Output, in order</th><th>What it shows</th></tr><tr><td>parent: pid 377553</td><td>the original process</td></tr><tr><td>child: pid 377554, ppid 377553 (before exec)</td><td><code>fork()</code> made a new PID whose parent is 377553</td></tr><tr><td>child: pid 377554 is now running sh (after exec)</td><td><span class="pill ok">same PID, different program</span></td></tr><tr><td>parent: child 377554 exited with status 7</td><td><code>waitpid()</code> collected the exit code</td></tr><tr><td>(never printed) this line only runs if exec failed</td><td>a successful <code>exec</code> doesn't return</td></tr></table>
+
+</div>

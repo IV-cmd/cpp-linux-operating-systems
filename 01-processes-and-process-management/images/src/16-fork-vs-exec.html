@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title"><code>fork()</code> vs <code>exec()</code></div>
+<table class="t"><tr><th></th><th><code>fork()</code></th><th><code>exec()</code> family</th></tr><tr><td>what it does</td><td>creates a new process</td><td>replaces the program in the current process</td></tr><tr><td>number of processes after</td><td>two</td><td>still one</td></tr><tr><td>PID</td><td>child gets a new one</td><td>unchanged</td></tr><tr><td>memory</td><td>child gets a copy (copy-on-write)</td><td>thrown away, new program loaded</td></tr><tr><td>returns</td><td>twice: 0 in the child, child's PID in the parent</td><td>never, if it succeeds</td></tr></table>
+
+</div>

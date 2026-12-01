@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">Measured: one program, two processes</div>
+<div class="row" style=""><div class="cell gray" style="flex:1;min-width:0px"><div class="big"><code>eos-server</code></div><div class="small">one file on disk</div></div></div><div class="arrow">↓</div><div class="row" style=""><div class="cell blue" style="flex:1;min-width:0px"><div class="big">PID 377524</div><div class="small">PPID 377517 (bash), STAT SN</div></div><div class="cell green" style="flex:1;min-width:0px"><div class="big">PID 377525</div><div class="small">PPID 377517 (bash), STAT SN</div></div></div>
+<div class="caption">Both came from the same executable, and <code>pgrep</code>, <code>ps</code> and <code>pstree</code> all showed two separate processes with the same parent.</div>
+</div>

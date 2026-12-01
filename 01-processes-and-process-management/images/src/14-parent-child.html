@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">Every process has a parent</div>
+<div class="row" style=""><div class="cell gray" style="flex:1;min-width:0px"><div class="big"><code>systemd</code></div><div class="small">PID 1, the first process</div></div></div><div class="arrow">↓</div><div class="row" style=""><div class="cell gray" style="flex:1;min-width:0px"><div class="big">terminal / sshd</div></div></div><div class="arrow">↓</div><div class="row" style=""><div class="cell blue" style="flex:1;min-width:0px"><div class="big"><code>bash</code></div><div class="small">my shell, the parent</div></div></div><div class="arrow">↓</div><div class="row" style=""><div class="cell green" style="flex:1;min-width:0px"><div class="big"><code>./eos-server</code></div><div class="small">the child: its PPID is bash's PID</div></div></div>
+<div class="caption">Processes form a tree. <code>pstree -p</code> draws it, and <code>ps -ef</code> shows the PPID column.</div>
+</div>

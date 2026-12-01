@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">Zombie vs orphan</div>
+<table class="t"><tr><th></th><th>Zombie</th><th>Orphan</th></tr><tr><td>who finished first</td><td>the child</td><td>the parent</td></tr><tr><td>is the child still running?</td><td>no, it has exited</td><td>yes</td></tr><tr><td>what's left</td><td>a process-table entry with its exit status</td><td>a normal running process</td></tr><tr><td>what Linux does</td><td>waits for the parent to call <code>wait()</code></td><td>reparents it to PID 1 or a subreaper</td></tr><tr><td>STAT in <code>ps</code></td><td><code>Z</code></td><td>whatever it is doing</td></tr></table>
+<div class="caption">A zombie uses no CPU or memory, just a PID. A parent that never calls <code>wait()</code> can leak enough of them to run out of PIDs.</div>
+</div>

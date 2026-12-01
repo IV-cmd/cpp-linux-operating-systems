@@ -1,0 +1,5 @@
+<div class="card ">
+<div class="title">The STAT letters I actually see</div>
+<table class="t"><tr><th>Letter</th><th>State</th><th>What it usually means</th></tr><tr><td><code>R</code></td><td>running or runnable</td><td>on a CPU, or waiting in the run queue</td></tr><tr><td><code>S</code></td><td>sleeping (interruptible)</td><td>waiting for something: a timer, a socket, a child</td></tr><tr><td><code>D</code></td><td>uninterruptible sleep</td><td>stuck in the kernel, usually on disk or NFS I/O</td></tr><tr><td><code>T</code></td><td>stopped</td><td>paused by a signal or a debugger</td></tr><tr><td><code>Z</code></td><td>zombie</td><td>finished, but the parent hasn't collected its exit status</td></tr></table>
+<div class="caption"><code>ps</code> can add extra letters after it: <code>s</code> session leader, <code>l</code> multi-threaded, <code>+</code> in the foreground group.</div>
+</div>
